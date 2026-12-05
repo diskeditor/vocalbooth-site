@@ -30,3 +30,4 @@
 .cn-cta { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin: 10px 0 30px; }
 .cn-cta .btn.primary { height: 46px; padding: 0 24px; display: inline-flex; align-items: center; }
 @media (max-width: 760px) { .cn-steps { grid-template-columns: 1fr; } .cn-hood dl { grid-template-columns: 1fr; } }
+.cn-lead, .cn-sub { font-weight: 500; }
