@@ -3,7 +3,7 @@
 .cn-hero { text-align: center; padding: 30px 0 26px; }
 .cn-hero h1 { font-size: clamp(28px, 4.2vw, 44px); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 14px; }
 .cn-lead { font-size: 18px; line-height: 1.55; color: var(--text); max-width: 760px; margin: 0 auto 12px; }
-.cn-sub { font-size: 15px; line-height: 1.6; color: var(--subtle); max-width: 720px; margin: 0 auto; }
+.cn-sub { font-size: 18px; line-height: 1.55; color: var(--text); max-width: 760px; margin: 0 auto; }
 .cn-apps { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin: 6px 0 30px; }
 .cn-apps .tx-card { flex: 0 1 330px; min-height: 0; }
 .cn-why { padding: 20px 24px; margin-bottom: 34px; }
