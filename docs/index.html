@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/transmitter.css">
 <link rel="stylesheet" href="assets/vocalbooth.css">
-<link rel="stylesheet" href="assets/connect.css?v=4">
+<link rel="stylesheet" href="assets/connect.css?v=5">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 </head>
@@ -34,7 +34,7 @@
 <section class="cn-hero">
   <h1>Connect, Review, Record</h1>
   <p class="cn-lead">No more juggling more than one app or complicated hardware. Connect puts studio-quality sound, picture, talkback and video conferencing into one place, built for post-production.</p>
-  <p class="cn-sub">Connect Studio is a Mac app for remote voice-over, ADR, loop group and client review sessions. Talent and clients can join on any web browser with nothing to install. Send one invitation link right from the app, and everyone invited to the session is connected. The sender sends the program picture and sound. Each person can be on their own output ready to record, or clients can watch, listen and give review notes, even drawing on the picture for added clarity. And it's all encrypted.</p>
+  <p class="cn-sub">Connect Studio is a Mac app for remote voice-over, ADR, loop group and client review sessions. Talent and clients can join on any web browser with nothing to install. Send one invitation link right from the app, and everyone invited to the session is connected. The sender sends the program picture and sound. Each person can be on their own output ready to record, or clients can watch, listen and give review notes, even drawing on the picture for added clarity. And it's all encrypted end to end, even for talent joining from a web browser.</p>
 </section>
 
 
@@ -50,13 +50,19 @@
   <div class="cn-grid"><div class="cn-feat"><h4>Made for people who don't want to deal with tech</h4><p>Click the link in the invitation and the session opens right in your web browser, with nothing to install. Choose your microphone, headphones and camera, and you're in.</p><p>Prefer an app? <b>Connect Talent</b> for Mac walks you through it with friendly cards: your name, the kind of session, your microphone with a live meter, your headphones and your camera. Then press the glowing <b>Join Room</b> button.</p></div><div class="cn-feat"><h4>Hear the studio your way</h4><p>The program and the studio's talkback have their own level and mute. In a client room, you can mute the program and just hear the talent.</p></div><div class="cn-feat"><h4>Sound your best</h4><p>Your mic is sent at full quality. Optional <b>noise reduction</b> (Light or Strong) helps in a less-than-perfect room.</p></div><div class="cn-feat"><h4>See the session</h4><p>Watch the studio's picture and everyone's cameras in a gallery that resizes as people join. Go <b>Big Picture</b> with one click, and draw on the picture when the studio allows it.</p></div></div>
 </section>
 
+<section id="security" class="cn-block">
+  <div class="cn-head"><h2>Security</h2></div>
+  <p class="cn-sec-lead">Connect sessions are encrypted end to end, in Connect Studio, in Connect Talent and in the web browser. Sound, picture, cameras and drawing are sealed on the sender's device and opened only by the people in the session. Our server passes them along but can't hear or see them, and nothing is recorded or stored on it.</p>
+  <div class="cn-grid"><div class="cn-feat"><h4>Your password stays on your device</h4><p>The room code and password are turned into the room's keys on each Mac or in each browser (PBKDF2-SHA256, 100,000 rounds, then HKDF). The password is never sent to our server, and the slow check means someone can't quickly guess passwords against a recorded session.</p></div><div class="cn-feat"><h4>The studio decides who's in</h4><p>Everyone has their own identity key that never leaves their device. When the studio lets someone in, it sends them that session's key, sealed so only that person can open it (X25519 key agreement).</p></div><div class="cn-feat"><h4>Everything in the session is sealed</h4><p>Sound, picture, cameras and drawing are encrypted with ChaCha20-Poly1305 using the studio's session key. Each packet is also protected against tampering.</p></div><div class="cn-feat"><h4>Browsers too</h4><p>In a web browser, the encryption happens in the page itself, so web talent get the same end-to-end protection as the Mac apps. It works in current Chrome, Edge, Safari and Firefox.</p></div><div class="cn-feat"><h4>What our server can see</h4><p>That a room exists (only as a one-way code, never its name or password), who is in it by name, and audio levels, so the session can run. It can't see or hear the sound, the picture, the cameras or the drawing.</p></div><div class="cn-feat"><h4>Nothing is stored</h4><p>Sessions aren't recorded on our server.</p></div></div>
+</section>
+
 <section class="cn-block">
   <div class="cn-head"><h2>Under the hood</h2></div>
   <div class="card cn-hood">
     <dl>
       <dt>Audio</dt><dd>Opus, with jitter buffering and clock drift correction; latency settings for nearby or long-distance talent.</dd>
       <dt>Picture</dt><dd>H.264 hardware encoding, adjustable from 2 to 12 Mbps.</dd>
-      <dt>Privacy</dt><dd>Sessions are encrypted with a key made from the room's code and password. Our server only passes the data along and can't listen in.</dd>
+      <dt>Privacy</dt><dd>End-to-end encrypted in Connect Studio, Connect Talent and the web browser. Our server can't hear or see sessions and stores nothing. <a href=\"#security\">More about security</a></dd>
       <dt>Mac</dt><dd>Both apps run on macOS 12.3 or later.</dd>
       <dt>Works with</dt><dd>Pro Tools (through Connect Send and Return) · video capture cards · NDI · Pro Tools Video Engine capture</dd>
     </dl>
