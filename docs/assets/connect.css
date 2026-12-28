@@ -31,3 +31,9 @@
 .cn-cta .btn.primary { height: 46px; padding: 0 24px; display: inline-flex; align-items: center; }
 @media (max-width: 760px) { .cn-steps { grid-template-columns: 1fr; } .cn-hood dl { grid-template-columns: 1fr; } }
 .cn-lead, .cn-sub { font-weight: 500; }
+
+/* screenshots */
+.cn-shot{margin:6px auto 30px;text-align:center}
+.cn-shot img{display:block;width:100%;max-width:1100px;height:auto;margin:0 auto;border-radius:14px;border:1px solid rgba(160,120,255,.35);box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.04)}
+.cn-shot-tall img{max-width:760px}
+.cn-shot figcaption{margin-top:14px;color:#b9b4cc;font-size:15px;line-height:1.5;max-width:760px;margin-left:auto;margin-right:auto}
